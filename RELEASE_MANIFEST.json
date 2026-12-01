@@ -1,0 +1,53 @@
+{
+  "release": "YOLO Traffic Manager HP V47 - Co mu & Phone Demo Opt-in Patch",
+  "date": "2026-11-23",
+  "source_archive": "YOLO_TRAFFIC_MANAGER_V47_FULL_FIX_PY311.zip",
+  "python_compile": "PASS",
+  "python_unit_tests": {
+    "passed": 209,
+    "total": 209,
+    "result": "PASS (logic tests; not AI accuracy)",
+    "platform": "Linux",
+    "python_version": "3.13.5"
+  },
+  "available_platform": "Windows 11 / Python 3.11 intended; not exercised on Windows",
+  "windows_gui_sql_nvidia_verified": false,
+  "actual_model_inference_benchmarked": false,
+  "checkpoints_embedded": false,
+  "model_install_command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\\TU_DONG_KIEM_TRA_VA_CHAY.ps1 -TryRecoverModels -InstallVerifiedModels -ReadOnlySqlProbe",
+  "models_downloaded_on_target": {
+    "yolo11s.pt": "Ultralytics/YOLO11 AGPL-3.0 (provenance, no pinned sha)",
+    "models/vn_license_plate.pt": "neitpm/vn-plate-detection-benchmark MIT, published SHA256 checked",
+    "models/helmet.pt": "iam-tsr/yolov8n-helmet-detection MIT, published SHA256 checked",
+    "models/phone_use.pt": "Optional external phone-use demo model, license not specified; SHA pinned; requires explicit informed opt-in; NOT EMBEDDED"
+  },
+  "license_plate_ocr_limitations": "Model detects plate boxes only. EasyOCR reads actual pixels; unreadable remains unknown.",
+  "helmet_limitations": "Available source is binary helmet/no_helmet, not a validated 3-class hat classifier.",
+  "local_db_writes": "None from installer/preflight; application itself retains existing SQL functionality",
+  "changed_files": [
+    "BAO_CAO_FIX_MU_PHONE_V47.md",
+    "BAO_CAO_KIEM_THU_FINAL_DEMO.md",
+    "BAT_DAU_1_LAN.cmd",
+    "CAI_DIEN_THOAI_VA_CHAY.cmd",
+    "CAI_MODEL_MU_BAO_HIEM.bat",
+    "HUONG_DAN_CHAY_FINAL_DEMO_1_LAN.md",
+    "HUONG_DAN_DEMO_MU_VA_DIEN_THOAI_V47.md",
+    "MODEL_SOURCES.md",
+    "README_FINAL_DEMO.md",
+    "TU_DONG_KIEM_TRA_VA_CHAY.ps1",
+    "app/detector.py",
+    "app/gui.py",
+    "app/phone_use.py",
+    "app/violation_engine.py",
+    "config.ini",
+    "test_final_headwear_phone_demo.py",
+    "test_final_model_install.py",
+    "test_v32_violation_engine.py",
+    "test_v46_train_sign_ready.py",
+    "tools/install_demo_models.py",
+    "tools/preflight_runtime.py",
+    "tools/smoke_models.py"
+  ],
+  "note_v47_headwear_phone": "No model weights in ZIP. Phone experimental model requires user consent and downloads on Windows.",
+  "phone_install_command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\\TU_DONG_KIEM_TRA_VA_CHAY.ps1 -TryRecoverModels -InstallVerifiedModels -InstallPhoneDemo -AcceptPhoneUnknownLicense -ReadOnlySqlProbe"
+}

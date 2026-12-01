@@ -1,0 +1,17 @@
+# YOLO Traffic Manager V5 - tuned BoT-SORT for highway / aerial traffic
+tracker_type: botsort
+track_high_thresh: 0.25
+track_low_thresh: 0.08
+new_track_thresh: 0.20
+track_buffer: 90
+match_thresh: 0.82
+fuse_score: True
+
+# Camera/drone motion compensation
+gmc_method: sparseOptFlow
+
+# ReID disabled for maximum compatibility/speed. Tracklet merging is handled in app code.
+proximity_thresh: 0.50
+appearance_thresh: 0.82
+with_reid: False
+model: auto

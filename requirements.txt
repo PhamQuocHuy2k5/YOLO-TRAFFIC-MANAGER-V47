@@ -1,0 +1,11 @@
+ultralytics>=8.3,<9
+Pillow>=10,<13
+customtkinter>=5.2,<6
+pyodbc>=5.2,<6
+easyocr>=1.7,<2
+huggingface_hub>=0.25,<2
+XlsxWriter>=3.2,<4
+reportlab>=4.2,<5
+opencv-contrib-python>=4.10,<5
+
+PyYAML>=6,<7

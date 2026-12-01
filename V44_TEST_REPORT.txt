@@ -1,0 +1,8 @@
+YOLO V44 — TEST SUMMARY (2026-11-21)
+
+Command: python -m compileall -q app tools training
+Command: python -m unittest discover -p 'test_v*.py' -q
+All tests use local fixtures/mocks for AI-related cases.
+No real GPU/video/SQL validation has been performed in this environment.
+No real traffic-sign detector model is included in ZIP; setup downloads optional 56-class ONNX.
+No accuracy/mAP claim without labeled test set.

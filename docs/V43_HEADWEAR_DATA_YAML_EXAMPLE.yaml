@@ -1,0 +1,9 @@
+# TEMPLATE ONLY. Set path to your own licensed labeled dataset.
+path: C:/EDIT_THIS_PATH/HEADWEAR_DATASET
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: helmet
+  1: no_helmet
+  2: sun_hat

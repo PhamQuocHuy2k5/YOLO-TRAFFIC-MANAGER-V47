@@ -1,0 +1,12 @@
+YOLO Traffic Manager V20 — verification, 2026-11-04
+
+Python source files: 19 tested via ast.parse (no syntax error).
+Regression suite: 19/19 passed (V17=5, V18=6, V19=4, V20=4).
+Tests cover OCR voting/consensus, async worker overwrite, GPU profile logic,
+OCR retry budget, and static UI structure.
+
+NOT VERIFIED: live YOLO model accuracy, CUDA on user's NVIDIA GPU,
+Windows desktop rendering, camera capture, SQL Server connection,
+real-world FPS, labeled-data mAP / OCR exact-match rate.
+
+These tests show internal logic consistency, NOT improved recognition accuracy.

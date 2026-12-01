@@ -1,0 +1,44 @@
+----------------------------------------------------------------------
+Ran 92 tests in 0.798s
+
+OK
+========================================================================
+YOLO TRAFFIC MANAGER V14.0 MODERN UI PRO - KIEM TRA HE THONG
+========================================================================
+Python: 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+OS: Linux-6.18.57-x86_64-with-glibc2.41
+
+[FAIL] customtkinter: No module named 'customtkinter'
+[OK] OpenCV: 4.13.0
+[OK] Pillow: 12.3.0
+[FAIL] Ultralytics: No module named 'ultralytics'
+[FAIL] pyodbc: No module named 'pyodbc'
+[FAIL] EasyOCR: No module named 'easyocr'
+[OK] XlsxWriter: 3.2.9
+[OK] ReportLab: 4.4.9
+
+[FAIL] Thieu thu vien. Chay: python -m pip install -r requirements.txt
+
+AI compute:
+  PyTorch: 2.10.0+cpu
+[INFO] CUDA khong kha dung -> ung dung tu dong dung CPU.
+
+OpenCV DNN Super Resolution:
+[INFO] Khong co dnn_superres; ANPR se fallback upscale Lanczos.
+[FAIL] Khong doc duoc ODBC Driver: No module named 'pyodbc'
+
+[FAIL] Kiem tra SQL Server: No module named 'pyodbc'
+
+[FAIL] Model YOLO: No module named 'ultralytics'
+Luu y: lan dau dung yolo11m.pt can Internet de Ultralytics tai model.
+
+[OK] Tracker: /mnt/data/HP_AUDIT/trackers/traffic_botsort.yaml
+Project folder: /mnt/data/HP_AUDIT
+
+V14.0 ANPR:
+[INFO] Chua co vn_license_plate.pt -> se dung model bien so du phong.
+[OK] OCR async: True | consensus reads: 3
+[OK] Video realtime playback: True | preview stride: 1
+========================================================================
+
+[GOI Y] Sau khi test_system.py OK, chay them: python quality_check.py

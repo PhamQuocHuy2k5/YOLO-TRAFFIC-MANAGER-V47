@@ -1,0 +1,28 @@
+YOLO Traffic Manager V47 — Verification on 2026-11-23
+Source: YOLO_HP_V46_AI_TRAIN_SIGN_READY_FULL.zip (user project)
+
+Implemented:
+  - Removed traffic-sign toggle/inference from active UI, image/video/camera pipeline.
+  - Added opt-in rider phone-use detection (requires special trained model).
+  - Added source/license-aware dataset downloader & label mapping + SHA dedup.
+  - Added high-accuracy low-contrast OCR variants (images only).
+  - Preserved prior V46 multi-plate, helmet, tracking, SQL, reporting code.
+  - Backwards compatible V47 upgrade with backups and rollback.
+
+Tests:
+  - Python compileall app/tools/training: PASS.
+  - unittest 43/43 PASS using stubbed Ultralytics import (logic only),
+    modules test_v43_smart_accuracy, test_v44_lane_cross_signs,
+    test_v45_accuracy_foundation, test_v46_accuracy_logic,
+    test_v46_helmet_restore, test_v47_phone_use,
+    test_v47_dataset_pipeline.
+
+Not tested:
+  - No local YOLO/PT inference (model weights NOT included).
+  - No Windows GPU, SQL live, webcam, actual FPS benchmarking.
+  - No downloading public datasets (requires account API key and license acceptance).
+  - No new training or measured changes to accuracy/mAP/F1/OCR.
+  - Cannot identify plates whose characters are physically invisible.
+
+The code/GUI can be used for other features when phone weights are absent;
+keep the phone-use toggle OFF until locally trained and evaluated.
